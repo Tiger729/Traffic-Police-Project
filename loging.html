@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loging form</title>
+    <link rel="stylesheet" href="TrafficPolice.css">
+    <script>
+        function validateform(){
+            var username = document.getElementById("username").value;
+            var username = document.getElementById("password").value;
+
+
+           //simple validation
+           if(username === "" || password === "") {
+            alert("Please enter the both usename and password.");
+            return false;
+           }
+
+           //Redirect to the next page
+           window.location.href =" singup.html"; // is URL net page 
+           
+           return false;
+        }
+    </script>
+    <style>
+   body {
+  background-image: url("dowload(3).jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  
+
+  }
+        
+    </style>
+</head>
+<body>
+   
+    <div class="contain">
+        <div class="text">
+            <h2>Loging Form</h2>
+            <form onsubmit ="return validateform();">
+                <label for="username">Username</label><br>
+                <input type="text" id="username" name="username" required><br><br>
+
+                <label for="password" id="password" >Password</label><br>
+                <input type="password" id="password" name="password" required><br><br>
+                <input type="submit" value="Loging">
+        </div>
+    </div>
+</body>
+</html>

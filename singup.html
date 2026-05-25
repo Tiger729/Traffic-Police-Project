@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singup Form</title>
+    <link rel="stylesheet" href="TrafficPolice.css">
+    <script>
+        function validateform(){
+            var yourname = document.getElementById("your name").value;
+            var username = document.getElementById("user name").value;
+            var yourid = document.getElementById("your id").value;
+            var yourpost = document.getElementById("your post").value;
+            var phoneno = document.getElementById("phone no").value;
+            var Email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+            var checkbox = document.getElementById("agree").value;
+            var submit = document.getElementById("next").value;
+            
+            if(yourname === "" || username === "" || yourid === "" || yourpost === "" || phoneno === "" || Email === "" || password === "" || checkbox === "" || submit === "" ) {
+            alert("please enter the both yourname ,username,yourid,yourpost,phoneno, email, password, agree ,next.");
+            return false;
+            }
+
+        }
+    </script>
+    <style>
+      body {
+  background-image: url("download(6).jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  
+
+  }
+    </style>
+    
+</head>
+<body>
+    <div class="logo-box">
+      <p>Sign up</p>
+
+      <form name="myForm" action="chalan.html" onsubmit="validateform();">
+        <input type="text" class="text-box" placeholder="your name"><br><br>
+        <input type="text"  class="text-box" placeholder="user name"><br><br>
+        <input type="text"  class="text-box" placeholder="your id"><br><br>
+        <input type="text"  class="text-box" placeholder="your post"><br><br>
+        <input type="contact number"  class="text-box" placeholder="phone no"><br><br>
+        <input type="email"  class="text-box"  placeholder="email"><br><br>
+        <input type="password"  class="text-box"  placeholder="password" required><br><br>
+        <input type="checkbox"  class="text-agree" > agree<br><br>
+        <input type="submit" value="next"  class="box" ><br><br>
+
+
+      </form>
+    </div>
+</body>
+</html>
